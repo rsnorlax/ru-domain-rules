@@ -88,7 +88,7 @@ anistar.org 3
 anistars.ru 2
 annas-archive.org 2
 ansys.com 2
-anthropic.com 3
+anthropic.com 2
 anthropic.qualtrics.com 2
 antizapret.prostovpn.org 3
 any.do 2
@@ -253,7 +253,6 @@ clashofclans.com 4
 clashroyaleapp.com 4
 claude.ai 4
 claude.com 2
-claudeusercontent.com 2
 clevelandclinic.org 2
 clickup.com 2
 clip.opus.pro 2
@@ -294,7 +293,7 @@ cub.red 3
 currenttime.tv 3
 curseforge.com 2
 cursor-cdn.com 2
-cursor.sh 3
+cursor.sh 2
 cursorapi.com 2
 cursorinfo.co.il 3
 cvedetails.com 2
@@ -302,7 +301,7 @@ cyberghostvpn.com 3
 cyxymu.info 2
 czx.to 3
 d.docs.live.net 3
-daemon-tools.cc 3
+daemon-tools.cc 2
 dailylviv.com 3
 danbooru.donmai.us 3
 dashboard.algolia.com 2
@@ -404,7 +403,7 @@ echofm.online 3
 edge.microsoft.com 3
 edgeservices.bing.com 3
 editorx.com 2
-edu-cisco.org 3
+edu-cisco.org 2
 ef.com 2
 ef.edu 2
 eggertspiele.de 2
@@ -532,7 +531,6 @@ ghostrc.game.idtech.services 4
 gifyu.com 3
 git.new 2
 githubcopilot.com 3
-githubusercontent.com 2
 gitlab.io 3
 glavred.info 3
 glavred.net 3
@@ -555,7 +553,7 @@ gpsonextra.net 2
 gpu-monkey.com 2
 gql.twitch.tv 4
 gr-assets.com 2
-grafana.com 3
+grafana.com 2
 grammarly.com 3
 grani.ru 2
 graph.whatsapp.com 2
@@ -607,7 +605,7 @@ home-connect.com 2
 home.by.me 2
 host.livekit.cloud 2
 hostgator.com 3
-hostinger.com 3
+hostinger.com 2
 hotels.com 2
 housebrand.com 2
 hqporner.com 3
@@ -616,11 +614,12 @@ hs.fi 3
 htmhell.dev 2
 httptoolkit.com 2
 hume.ai 2
-hybrid-analysis.com 2
+hybrid-analysis.com 4
 hyperhost.ua 3
 hyperlapse.instagram.com 2
 i.instagram.com 2
 i.sakh.com 2
+iappscert.com 2
 ibm.com 2
 ibytedtos.com 2
 ichef.bbci.co.uk 3
@@ -651,7 +650,7 @@ intel.com 4
 intel.de 2
 intel.nl 2
 intelix.sophos.com 2
-interactivebrokers.co.uk 2
+interactivebrokers.co.uk 3
 intercom.io 2
 interfax.com.ua 3
 internalfb.com 3
@@ -699,7 +698,7 @@ kinogo.uk 2
 kinopub.me 2
 kinovod.net 2
 kinozal.guru 2
-kinozal.me 3
+kinozal.me 2
 kinozal.tv 3
 kinozaltv.life 2
 klarna.com 2
@@ -742,7 +741,7 @@ lingq.com 2
 linkedin.com 3
 linktr.ee 3
 linuxiac.com 3
-livetv.sx 3
+livetv.sx 2
 liveuamap.com 3
 localbitcoins.com 3
 locals.md 3
@@ -750,7 +749,6 @@ login.amd.com 3
 lolz.guru 3
 lookerstudio.google.com 2
 lostfilm.download 2
-lostfilm.today 2
 lostfilm.tv 4
 lostfilm.tw 2
 lostfilm.uno 2
@@ -824,7 +822,6 @@ miracleptr.wordpress.com 2
 miro-apps.com 2
 miro.com 2
 mirostatic.com 2
-mistral.ai 2
 mixcloud.com 2
 mmcdn.com 2
 mobile.events.data.microsoft.com 3
@@ -1055,7 +1052,6 @@ platform.twitter.com 3
 playboy.com 2
 playnintendo.com 2
 plugshare.com 2
-pnpm.io 2
 pokedex3d.com 2
 pokemon-moon.com 2
 pokemon-sun.com 2
@@ -1188,6 +1184,7 @@ roblox.com 2
 root-nation.com 3
 roskomsvoboda.org 3
 rpm.grafana.com 3
+rt.pornhub.org 2
 ru.bellingcat.com 2
 ru.depositphotos.com 3
 ru.iherb.com 3
